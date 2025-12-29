@@ -6,6 +6,8 @@ A professional, feature-rich counter application built with React and Vite. This
 ![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+
+![alt text](image-1.png)
 ##  Features
 
 ###  Core Functionality
